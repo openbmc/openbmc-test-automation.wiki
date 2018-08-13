@@ -3,7 +3,7 @@
 
 To get started on the existing test infrastructure:
 
-- [x] Test Workgroup Wiki: https://github.com/openbmc/openbmc/wiki/Test-work---group
+- [x] Test Workgroup Wiki: https://github.com/openbmc/openbmc/wiki/Test-work-group
 
 - [x] Test Repository: https://github.com/openbmc/openbmc-test-automation
 
