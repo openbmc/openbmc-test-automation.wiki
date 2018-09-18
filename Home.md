@@ -2,6 +2,7 @@
 
 
 To get started on the existing test infrastructure:
+- [x] OpenBMC Test sign-on: https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
 - [x] Test Workgroup Wiki: https://github.com/openbmc/openbmc/wiki/Test-work-group
 
