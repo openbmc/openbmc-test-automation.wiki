@@ -4,6 +4,7 @@
 
 - Branch : (gerrit/thud)  https://github.com/openbmc/openbmc-test-automation/tree/thud
 - Release Note: https://github.com/openbmc/openbmc-test-automation/releases
+- Testing thud branch in progress for stable release
 
 *BMCweb Master (Coming soon)*
 
