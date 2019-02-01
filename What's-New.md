@@ -1,6 +1,6 @@
-*Feb 01 2019*
-- OpenBMC Master build is staged to move to bmcweb (redfishserver), Will keep posted on IRC #openbmc 
-- Final Thud branch ( Community release ) test in progress.
+*Feb 02 2019*
+- OpenBMC Master build with bmcweb (redfishserver) - Tested good
+- Thud Master branch ( Community release ) - Tested good
 
 *Jan 25 2019*
 
