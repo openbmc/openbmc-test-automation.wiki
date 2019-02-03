@@ -1,5 +1,5 @@
 *Feb 02 2019*
-- OpenBMC Master build with bmcweb (redfishserver) - Tested good
+- OpenBMC Master build with bmcweb (redfish server) - Tested good
 - Thud Master branch ( Community release ) - Tested good
 
 *Jan 25 2019*
