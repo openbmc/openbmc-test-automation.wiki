@@ -1,3 +1,7 @@
+*Feb 13 2019*
+- OpenBMC Master code is now running with BMC redfish server (bmcweb)
+- Deprecating legacy REST and moving to redfish
+
 *Feb 02 2019*
 - OpenBMC Released Master build with bmcweb (redfish server) - Tested good
 - Thud Master branch ( Community release ) - Tested good 
