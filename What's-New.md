@@ -1,3 +1,6 @@
+*Feb 15 2019*
+- 2.6 Release announcement
+
 *Feb 13 2019*
 - OpenBMC Master code is now running with BMC redfish server (bmcweb)
 - Deprecating legacy REST and moving to redfish
