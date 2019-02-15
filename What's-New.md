@@ -1,5 +1,5 @@
 *Feb 15 2019*
-- 2.6 Release announcement
+- Release announcement - http://www.kurttaylor.com/blog/2019/02/openbmc-2-6-release/
 
 *Feb 13 2019*
 - OpenBMC Master code is now running with BMC redfish server (bmcweb)
