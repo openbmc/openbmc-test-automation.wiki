@@ -1,3 +1,7 @@
+*March 20 2019*
+- DMTF tool support run from test.
+- Local user management(Redfish/IPMI) test support 
+
 *Feb 15 2019*
 - Release announcement - http://www.kurttaylor.com/blog/2019/02/openbmc-2-6-release/
 
