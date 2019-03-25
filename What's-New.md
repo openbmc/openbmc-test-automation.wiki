@@ -1,3 +1,6 @@
+*March 25 2019*
+- Updated CONTRIBUTING.md 
+
 *March 20 2019*
 - DMTF tool support run from test.
 - Local user management(Redfish/IPMI) test support 
