@@ -1,3 +1,12 @@
+*June 03 2019*
+From Python release note
+```
+DEPRECATION: Python 2.7 will reach the end of its life on January 1st, 2020.
+Please upgrade your Python as Python 2.7 won't be maintained after that date.
+A future version of pip will drop support for Python 2.7
+```
+We will continue to support 2.7 changes however it is advised to move to higher 3.x stable version.
+
 *March 25 2019*
 - Updated CONTRIBUTING.md 
 
