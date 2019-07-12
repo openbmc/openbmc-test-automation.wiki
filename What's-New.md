@@ -1,3 +1,9 @@
+*July 08 2019*
+
+Community v2.7 warrior branch and release note.
+
+https://github.com/openbmc/openbmc-test-automation/releases/tag/v2.7-warrior-stable
+
 *June 03 2019*
 From Python release note
 ```
