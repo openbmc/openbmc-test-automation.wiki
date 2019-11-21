@@ -1,3 +1,10 @@
+*Nov 20 2019*
+> From Kurt Taylor IRC note:
+
+> There isn't an official yocto 2.8 (they are jumping to 3.0) and we won't release openbmc until May 2020 to line up with > the 3.1 yocto release since November was too soon after the August release. > https://github.com/openbmc/openbmc/wiki/Releases
+
+So we wont be releasing 2.8 as mentioned bellow.
+
 *Nov 08 2019*
 Community,
 
