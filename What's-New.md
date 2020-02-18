@@ -1,3 +1,6 @@
+*Feb 18 2020*
+Migrate and prioritize using redfish and deprecate legacy REST changes.
+
 *Nov 20 2019*
 > From Kurt Taylor IRC note:
 
