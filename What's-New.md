@@ -1,4 +1,9 @@
+*May 13 2020*
+
+Gearing up for yocto 2.8 dev release. Testing and automation fixes in progress from community.
+
 *Feb 18 2020*
+
 Migrate and prioritize using redfish and deprecate legacy REST changes.
 
 *Nov 20 2019*
