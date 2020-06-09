@@ -1,3 +1,6 @@
+*June 9 2020*
+Community 2.8 Tagging build testing report https://lists.ozlabs.org/pipermail/openbmc/2020-June/021961.html
+
 *Nov 20 2019*
 > From Kurt Taylor IRC note:
 
