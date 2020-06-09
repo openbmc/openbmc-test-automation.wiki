@@ -9,6 +9,11 @@ Testing https://lists.ozlabs.org/pipermail/openbmc/2020-June/021961.html
 * Redfish support for 2019.4 Schemas
 * GUI enhancements: LDAP, certificate management
 
+*June 8 2020*
+
+As part of the tagging build testing release, test repository code changes to stabilize and changes needed to support latest python and robot packages compatibility changes are also going in.
+
+
 *May 13 2020*
 
 Gearing up for yocto 2.8 dev release. Testing and automation fixes in progress from community.
