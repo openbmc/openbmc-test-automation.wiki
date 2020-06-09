@@ -1,12 +1,13 @@
 *June 9 2020*
 
+Testing https://lists.ozlabs.org/pipermail/openbmc/2020-June/021961.html
+
 * Yocto refresh to "Dunfell" version 3.1
 * Redfish support for: full certificate management, complete LDAP
   management, full sensor support, event service schema, task schema
 * Move to Redfish Specification 1.9.0
 * Redfish support for 2019.4 Schemas
 * GUI enhancements: LDAP, certificate management
-
 
 *May 13 2020*
 
