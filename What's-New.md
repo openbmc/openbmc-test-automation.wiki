@@ -1,3 +1,13 @@
+*June 9 2020*
+
+* Yocto refresh to "Dunfell" version 3.1
+* Redfish support for: full certificate management, complete LDAP
+  management, full sensor support, event service schema, task schema
+* Move to Redfish Specification 1.9.0
+* Redfish support for 2019.4 Schemas
+* GUI enhancements: LDAP, certificate management
+
+
 *May 13 2020*
 
 Gearing up for yocto 2.8 dev release. Testing and automation fixes in progress from community.
