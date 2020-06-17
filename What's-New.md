@@ -1,3 +1,7 @@
+*June 17 2020*
+
+OpenBMC Test is under going changes to support and add new redfish API, state management and for near future REST ( /xyz/ URI) disablement work. You will noticed changes in latest code.
+
 *June 9 2020*
 
 Testing https://lists.ozlabs.org/pipermail/openbmc/2020-June/021961.html
