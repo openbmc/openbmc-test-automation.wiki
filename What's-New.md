@@ -1,3 +1,9 @@
+*July 8 2020*
+
+New test release for stable 2.8.0
+https://github.com/openbmc/openbmc-test-automation/releases/tag/v2.8.0-stable
+
+
 *June 17 2020*
 
 OpenBMC Test is under going changes to support and add new redfish API, state management and for near future REST ( /xyz/ URI) disablement work. You will noticed changes in latest code.
