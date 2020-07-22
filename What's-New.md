@@ -1,3 +1,9 @@
+*July 22 2020*
+
+We are working toward automation to test the GUI Vue infrastructure which is is due to be made available in the upstream build.
+
+The current GUI angular code can still be use from the branch https://github.com/openbmc/openbmc-test-automation/tree/2.8.0 and upstream test master branch may not have fixes ahead.
+
 *July 8 2020*
 
 New test release for stable 2.8.0
