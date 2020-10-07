@@ -1,3 +1,7 @@
+*Oct 7 2020*
+
+We are adding a new boot table which is targeted for redfish ONLY boot process. This is eventually going to be first choice for the near future. Current had the mix and match REST vs Redfish code out there during booting your system.
+
 *July 22 2020*
 
 We are working toward automation to test the GUI Vue infrastructure which is is due to be made available in the upstream build.
