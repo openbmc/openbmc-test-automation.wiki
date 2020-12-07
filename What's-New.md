@@ -1,3 +1,7 @@
+*Dec 07 2020*
+
+we are working on Redfish only infrastructure code. Currently by default using the REST interface, to switch to part redfish one can use this CLI option `-v REDFISH_SUPPORT_TRANS_STATE:1`. This will be eventually replace by logical code to auto detect in near future. 
+
 *Oct 7 2020*
 
 We are adding a new boot table which is targeted for redfish ONLY boot process. This is eventually going to be first choice for the near future. Current had the mix and match REST vs Redfish code out there during booting your system.
