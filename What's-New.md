@@ -1,3 +1,8 @@
+*March 19 2021*
+
+Test can be run on openbmc stack for POWER, x86 and others. Support are in place with more changes in progress.
+You can catch us on openbmc Discord to refer or talk to us. See you there.
+
 *Dec 07 2020*
 
 we are working on Redfish only infrastructure code. Currently by default using the REST interface, to switch to part redfish one can use this CLI option `-v REDFISH_SUPPORT_TRANS_STATE:1`. This will be eventually replace by logical code to auto detect in near future. 
