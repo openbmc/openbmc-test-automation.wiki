@@ -74,10 +74,36 @@ Redfish Service Validator :: Test BMC using https://github.com/DMT... | [32mPAS
 1 test total, 1 passed, 0 failed
 ==============================================================================
 ```
-**5. Regression Test bucket (Refer test_lists/witherspoon/regression_bucket_master):**
+**5. Regression Test bucket (Refer test_lists/witherspoon/regression_bucket_master): FAIL**
 ```
-Test Case: 66
-Failed   : 
+Test Case: 58
+Failed   : 14
+```
+
+```
+==============================================================================
+Redfish & Ipmi                                                        | FAIL |
+72 critical tests, 58 passed, 14 failed
+72 tests total, 58 passed, 14 failed
+==============================================================================
+```
+
+Note: To debug the following failure 
+```
+- Configure_Hostname_And_Verify
+- Add_Valid_IPv4_Addres_And_Verify
+- Verify_Client_Certificate_Replace
+- Verify_CA_Certificate_Replace
+- Verify_Client_Certificate_Install
+- Verify_CA_Certificate_Install
+- Verify_Maximum_CA_Certificate_Install
+- Verify_Error_While_Uploading_Same_CA_Certificate
+- Verify_CSR_Generation_For_Client_Certificate
+- Verify_Expired_Certificate_Install
+- Verify_Not_Yet_Valid_Certificate_Install
+- Verify_Not_Yet_Valid_Certificate_Replace
+- Verify_Certificates_Location_Via_Redfish
+- Login_And_Verify_HTTP_Response_Header
 ```
 
 **6. IPMI:**
