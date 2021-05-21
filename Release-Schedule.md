@@ -91,10 +91,10 @@ Test Case:
 Failed   : 
 ```
 
-9. BMC web GUI Test: PASSED
-
+**9. BMC web GUI Test: PASS**
+```
 Manually check options and pages and they looks intact.
-
+```
 ****************************************************************************************************************
 
 *June 9 2020*
