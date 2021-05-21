@@ -78,7 +78,7 @@ Redfish Service Validator :: Test BMC using https://github.com/DMT... | [32mPAS
 ```
 **5. Regression Test bucket (Refer test_lists/witherspoon/regression_bucket_master): FAIL**
 ```
-Test Case: 58
+Test Case: 72
 Failed   : 14
 ```
 
