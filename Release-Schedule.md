@@ -108,7 +108,7 @@ Note: To debug the following failure
 - Login_And_Verify_HTTP_Response_Header
 ```
 
-**6. IPMI:**
+**6. IPMI Test bucket: FAIL**
 ```
 Test Case: 86
 Failed   : 21
