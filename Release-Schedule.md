@@ -1,8 +1,8 @@
-*May 21 2021*
+***May 21 2021***
 
 Community 2.10 Tagging build testing https://jenkins.openbmc.org/job/release-tag/9/ 
 
-Status: IN PROGRESS
+**Status: IN PROGRESS**
 ```
 Build: https://jenkins.openbmc.org/job/release-tag/9/
 BMC Driver Version: 2.10.0-rc1-dirty    
