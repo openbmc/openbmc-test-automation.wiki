@@ -86,10 +86,26 @@ Test Case:
 Failed   : 
 ```
 
-7. BMC Reset test:
+**7. BMC Reset test (Loop 20 iteration at Host standby and check for errors): PASS**
 ```
 Test Case: 1
-Failed   : 
+Failed   : 0
+```
+
+```
+Boot Type                                Total Pass Fail
+---------------------------------------- ----- ---- ----
+Redfish OBMC Reboot (off)                   20   20    0
+========================================================
+Totals                                      20   20    0
+
+
+Run Multiple BMC Reset Via Redfish :: Execute multiple reboots via... | [32mPASS[0m |
+------------------------------------------------------------------------------
+Test Bmc Reset Loop :: Power cycle loop. This is to test where net... | [32mPASS[0m |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
 ```
 
 8. SNMP Test:
