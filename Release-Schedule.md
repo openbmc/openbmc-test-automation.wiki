@@ -55,12 +55,18 @@ RF SYS GracefulRestart                       1    1    0
 ========================================================
 Totals                                      15   15    0
 ```
-4. Redfish validator:
+**4. Redfish validator: PASS**
 ```
 Test Case: 1
-Failed   : 
+Failed   : 0
 ```
 
+```
+Redfish Service Validator :: Test BMC using https://github.com/DMT... | [32mPASS[0m |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+```
 5. Redfish Test bucket (Local user/Cert/network/Datetime etc):
 ```
 Test Case: 
