@@ -108,7 +108,7 @@ Test Bmc Reset Loop :: Power cycle loop. This is to test where net... | [32mPAS
 ==============================================================================
 ```
 
-8. SNMP Test:
+**8. SNMP Test:**
 ```
 Test Case: 
 Failed   : 
