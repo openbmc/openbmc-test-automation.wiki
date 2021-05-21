@@ -110,8 +110,41 @@ Note: To debug the following failure
 
 **6. IPMI:**
 ```
-Test Case: 
-Failed   : 
+Test Case: 86
+Failed   : 21
+```
+
+```
+==============================================================================
+Ipmi                                                                  | FAIL |
+86 critical tests, 65 passed, 21 failed
+86 tests total, 65 passed, 21 failed
+==============================================================================
+```
+Note: To debug the following failure 
+```
+- Test_FRU_Device_Name
+- Test_Activate_Payload
+- Test_Deactivate_Payload
+- Test_Get_Payload_Instance_Info
+- Test_TPM_Enable_SDR_Info
+- Test_Sensor_Threshold_Via_IPMI
+- Set_SOL_Enabled
+- Set_SOL_Disabled
+- Set_Valid_SOL_Privilege_Level
+- Set_Invalid_SOL_Privilege_Level
+- Set_Invalid_SOL_Retry_Count
+- Set_Invalid_SOL_Retry_Interval
+- Set_Invalid_SOL_Character_Accumulate_Level
+- Set_Invalid_SOL_Character_Send_Threshold
+- Verify_SOL_During_Boot
+- Verify_Deactivate_Non_Existing_SOL
+- Set_Valid_SOL_Retry_Count
+- Set_Valid_SOL_Retry_Interval
+- Set_Valid_SOL_Character_Accumulate_Level
+- Set_Valid_SOL_Character_Send_Threshold
+- Verify_Continuous_Activation_And_Deactivation_Of_SOL
+- 
 ```
 
 **7. BMC Reset test (Loop 20 iteration at Host standby and check for errors): PASS**
