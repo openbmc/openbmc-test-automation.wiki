@@ -100,7 +100,7 @@ Failed   :
 
 **9. BMC web GUI Test: PASS**
 ```
-Manually check options and pages and they looks intact.
+Manually checked options and pages and they look intact and working.
 ```
 ****************************************************************************************************************
 
