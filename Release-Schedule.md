@@ -1,6 +1,6 @@
 *May 21 2021*
 
-Community 2.9 Tagging build testing https://jenkins.openbmc.org/job/release-tag/9/ 
+Community 2.10 Tagging build testing https://jenkins.openbmc.org/job/release-tag/9/ 
 
 Status: IN PROGRESS
 ```
