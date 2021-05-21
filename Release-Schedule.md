@@ -17,6 +17,13 @@ System: Witherspoon
 Test case: 1
 Failed   : 0
 ```
+```
+Redfish Bmc Code Update :: Update the BMC code on a target BMC via... | [32mPASS[0m |
+1 critical test, 1 passed, 0 failed
+1 test total, 1 passed, 0 failed
+==============================================================================
+```
+
 **2. HW CI test(refer openbmc testfile test_lists/HW_CI) : PASS**
 ```
 Test Case: 20
