@@ -74,9 +74,9 @@ Redfish Service Validator :: Test BMC using https://github.com/DMT... | [32mPAS
 1 test total, 1 passed, 0 failed
 ==============================================================================
 ```
-5. Redfish Test bucket (Local user/Cert/network/Datetime etc):
+**5. Regression Test bucket (Refer test_lists/witherspoon/regression_bucket_master):**
 ```
-Test Case: 
+Test Case: 66
 Failed   : 
 ```
 
