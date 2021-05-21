@@ -10,7 +10,6 @@ BMC Driver Version: 2.10.0-rc1-dirty
 System: Witherspoon
 ```
 
-
 **Test Report:**
 
 **1. Code update from recent upstream master to candidate tag 2.10.0-rc1-dirty:  PASS**
@@ -18,7 +17,6 @@ System: Witherspoon
 Test case: 1
 Failed   : 0
 ```
-
 **2. HW CI test(refer openbmc testfile test_lists/HW_CI) : PASS**
 ```
 Test Case: 20
@@ -32,7 +30,6 @@ Ipmi & Tests & Redfish                                                | PASS |
 20 tests total, 20 passed, 0 failed
 ==============================================================================
 ```
-
 **3. Boot Test with Partition:  PASS**
 ```
 Test Case: 13
@@ -58,7 +55,6 @@ RF SYS GracefulRestart                       1    1    0
 ========================================================
 Totals                                      15   15    0
 ```
-
 4. Redfish validator:
 ```
 Test Case: 1
