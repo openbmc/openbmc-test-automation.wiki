@@ -2,6 +2,8 @@
 
 Community 2.10 Tagging build testing https://jenkins.openbmc.org/job/release-tag/9/ 
 
+OpenBMC test repository will also tag a branch and release once this activity is completed. 
+
 # Status: IN PROGRESS
 ```
 Build: https://jenkins.openbmc.org/job/release-tag/9/
