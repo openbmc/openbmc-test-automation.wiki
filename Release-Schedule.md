@@ -24,7 +24,7 @@ Redfish Bmc Code Update :: Update the BMC code on a target BMC via... | [32mPAS
 ==============================================================================
 ```
 
-**2. HW CI test(refer openbmc testfile test_lists/HW_CI) : PASS**
+**2. HW CI test(Refer test_lists/HW_CI) : PASS**
 ```
 Test Case: 20
 Failed   : 0
