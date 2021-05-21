@@ -3,6 +3,11 @@
 Community 2.9 Tagging build testing https://jenkins.openbmc.org/job/release-tag/9/ 
 
 Status: IN PROGRESS
+```
+Build: https://jenkins.openbmc.org/job/release-tag/9/
+BMC Driver Version: 2.10.0-rc1-dirty    (Linux witherspoon 5.10.36-fa5949e #1 Thu May 20 16:34:31 UTC 2021 armv6l GNU/Linux)
+System: Witherspoon
+```
 
 *June 9 2020*
 
