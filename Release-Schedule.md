@@ -18,7 +18,7 @@ System: Witherspoon
 - [ ] 4. https://github.com/openbmc/phosphor-host-ipmid/issues/172
 - [ ] 5. https://github.com/openbmc/phosphor-snmp/issues/3
 
-**Test Report:**
+# Test Report
 
 **1. Code update from recent upstream master to candidate tag 2.10.0-rc1-dirty:  PASS**
 ```
