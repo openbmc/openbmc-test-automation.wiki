@@ -12,11 +12,11 @@ BMC Driver Version: 2.10.0-rc1-dirty
 System: Witherspoon
 ```
 # Defect List:
- 1. https://github.com/openbmc/phosphor-certificate-manager/issues/19
- 2. https://github.com/openbmc/phosphor-certificate-manager/issues/20
- 3. https://github.com/openbmc/phosphor-host-ipmid/issues/171
- 4. https://github.com/openbmc/phosphor-host-ipmid/issues/172
- 5. https://github.com/openbmc/phosphor-snmp/issues/3
+- [ ] 1. https://github.com/openbmc/phosphor-certificate-manager/issues/19
+- [ ] 2. https://github.com/openbmc/phosphor-certificate-manager/issues/20
+- [ ] 3. https://github.com/openbmc/phosphor-host-ipmid/issues/171
+- [ ] 4. https://github.com/openbmc/phosphor-host-ipmid/issues/172
+- [ ] 5. https://github.com/openbmc/phosphor-snmp/issues/3
 
 **Test Report:**
 
