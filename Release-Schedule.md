@@ -6,6 +6,8 @@ yocto release refer https://wiki.yoctoproject.org/wiki/Releases
 
 OpenBMC test repository will also tag a branch and release once this activity is completed. 
 
+You can reach out to us on Discord https://discord.gg/69Km47zH98    #test-automation
+
 # Status: COMPLETED
 
 **Overall, the driver is stable. The certificate failures could potentially block LDAP secure functions.**
