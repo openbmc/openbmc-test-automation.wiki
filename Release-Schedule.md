@@ -144,7 +144,6 @@ Note: To debug the following failure
 - Set_Valid_SOL_Character_Accumulate_Level
 - Set_Valid_SOL_Character_Send_Threshold
 - Verify_Continuous_Activation_And_Deactivation_Of_SOL
-- 
 ```
 
 **7. BMC Reset test (Loop 20 iteration at Host standby and check for errors): PASS**
@@ -169,10 +168,30 @@ Test Bmc Reset Loop :: Power cycle loop. This is to test where net... | [32mPAS
 ==============================================================================
 ```
 
-**8. SNMP Test:**
+**8. SNMP Test: FAIL**
 ```
-Test Case: 
-Failed   : 
+Test Case: 13
+Failed   : 6
+```
+
+```
+Configure SNMP Manager With Less Octet IP And Verify :: Configure ... | FAIL |
+Allowing the configuration of an invalid SNMP.: 200 != 400
+------------------------------------------------------------------------------
+Test Bmc Snmp Config :: This testing requires special setup where ... | FAIL |
+13 critical tests, 7 passed, 6 failed
+13 tests total, 7 passed, 6 failed
+==============================================================================
+```
+
+Note: To debug the following failure 
+```
+- Configure_SNMP_Manager_With_Less_Octet_IP_And_Verify
+- Configure_SNMP_Manager_On_BMC_With_Out_Of_Range_IP_And_Verify
+- Configure_SNMP_Manager_On_BMC_With_Empty_Port_And_Verify
+- Configure_SNMP_Manager_On_BMC_With_Negative_Port_And_Verify
+- Configure_SNMP_Manager_On_BMC_With_Alpha_Port_And_Verify
+- Configure_SNMP_Manager_On_BMC_With_Out_Of_Range_Port_And_Verify
 ```
 
 **9. BMC web GUI Test: PASS**
