@@ -92,8 +92,8 @@ Redfish & Ipmi                                                        | FAIL |
 
 Note: Bug opened for the failure. Not a blocker since LDAP services are removed from Witherspoon, but should be working in others.  
 ```
-- Configure_Hostname_And_Verify
-- Add_Valid_IPv4_Addres_And_Verify
+- Configure_Hostname_And_Verify      [New interface to use, need to check automation]
+- Add_Valid_IPv4_Addres_And_Verify   [Working fine, need to check automation]
 - Verify_Client_Certificate_Replace
 - Verify_CA_Certificate_Replace
 - Verify_Client_Certificate_Install
