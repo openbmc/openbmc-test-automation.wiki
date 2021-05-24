@@ -184,7 +184,7 @@ Test Bmc Snmp Config :: This testing requires special setup where ... | FAIL |
 ==============================================================================
 ```
 
-Note: To debug the following failure 
+Note: Bug opened for the failure. Not a blocker but negative use cases test failure.  
 ```
 - Configure_SNMP_Manager_With_Less_Octet_IP_And_Verify
 - Configure_SNMP_Manager_On_BMC_With_Out_Of_Range_IP_And_Verify
@@ -193,6 +193,7 @@ Note: To debug the following failure
 - Configure_SNMP_Manager_On_BMC_With_Alpha_Port_And_Verify
 - Configure_SNMP_Manager_On_BMC_With_Out_Of_Range_Port_And_Verify
 ```
+**bug:**  `https://github.com/openbmc/phosphor-snmp/issues/3`
 
 **9. BMC web GUI Test: PASS**
 ```
