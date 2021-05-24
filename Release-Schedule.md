@@ -107,7 +107,10 @@ Note: Bug opened for the failure. Not a blocker since LDAP services are removed 
 - Verify_Certificates_Location_Via_Redfish
 - Login_And_Verify_HTTP_Response_Header
 ```
-**bug:**  `https://github.com/openbmc/phosphor-certificate-manager/issues/19`
+**bug:** 
+
+- [ ] 1. https://github.com/openbmc/phosphor-certificate-manager/issues/19
+- [ ] 2. https://github.com/openbmc/phosphor-certificate-manager/issues/20
 
 **6. IPMI Test bucket: FAIL**
 ```
@@ -194,7 +197,8 @@ Note: Bug opened for the failure. Not a blocker but negative use cases test fail
 - Configure_SNMP_Manager_On_BMC_With_Alpha_Port_And_Verify
 - Configure_SNMP_Manager_On_BMC_With_Out_Of_Range_Port_And_Verify
 ```
-**bug:**  `https://github.com/openbmc/phosphor-snmp/issues/3`
+**bug:**
+- [ ] https://github.com/openbmc/phosphor-snmp/issues/3
 
 **9. BMC web GUI Test: PASS**
 ```
