@@ -215,7 +215,7 @@ Note: Bug opened for the failure. Not a blocker but negative use cases test fail
 
 **9. BMC web GUI Test: PASS**
 ```
-Manually checked pages and they look intact. If required more operation based function can be checked.
+Manually checked pages and it's operation and they look intact and working.
 ```
 ****************************************************************************************************************
 
