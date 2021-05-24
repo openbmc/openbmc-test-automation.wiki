@@ -151,6 +151,7 @@ Note: Bug opened for the failure. Not a blocker.
 ```
 **bug:** 
 - [ ] 1. https://github.com/openbmc/phosphor-host-ipmid/issues/171
+- [ ] 2. https://github.com/openbmc/phosphor-host-ipmid/issues/172
 
 **7. BMC Reset test (Loop 20 iteration at Host standby and check for errors): PASS**
 ```
