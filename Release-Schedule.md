@@ -11,6 +11,12 @@ BMC Driver Version: 2.10.0-rc1-dirty
 (Linux witherspoon 5.10.36-fa5949e #1 Thu May 20 16:34:31 UTC 2021 armv6l GNU/Linux)
 System: Witherspoon
 ```
+# Defect List:
+ 1. https://github.com/openbmc/phosphor-certificate-manager/issues/19
+ 2. https://github.com/openbmc/phosphor-certificate-manager/issues/20
+ 3. https://github.com/openbmc/phosphor-host-ipmid/issues/171
+ 4. https://github.com/openbmc/phosphor-host-ipmid/issues/172
+ 5. https://github.com/openbmc/phosphor-snmp/issues/3
 
 **Test Report:**
 
