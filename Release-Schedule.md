@@ -125,7 +125,7 @@ Ipmi                                                                  | FAIL |
 86 tests total, 65 passed, 21 failed
 ==============================================================================
 ```
-Note: To debug the following failure 
+Note: Bug opened for the failure. Not a blocker.  
 ```
 - Test_FRU_Device_Name
 - Test_Activate_Payload
@@ -149,6 +149,8 @@ Note: To debug the following failure
 - Set_Valid_SOL_Character_Send_Threshold
 - Verify_Continuous_Activation_And_Deactivation_Of_SOL
 ```
+**bug:** 
+- [ ] 1. https://github.com/openbmc/phosphor-host-ipmid/issues/171
 
 **7. BMC Reset test (Loop 20 iteration at Host standby and check for errors): PASS**
 ```
