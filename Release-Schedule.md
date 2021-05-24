@@ -90,7 +90,7 @@ Redfish & Ipmi                                                        | FAIL |
 ==============================================================================
 ```
 
-Note: To debug the following failure 
+Note: Bug opened for the failure. Not a blocker since LDAP services are removed from Witherspoon, but should be working in others.  
 ```
 - Configure_Hostname_And_Verify
 - Add_Valid_IPv4_Addres_And_Verify
@@ -107,6 +107,7 @@ Note: To debug the following failure
 - Verify_Certificates_Location_Via_Redfish
 - Login_And_Verify_HTTP_Response_Header
 ```
+**bug:**  `https://github.com/openbmc/phosphor-certificate-manager/issues/19`
 
 **6. IPMI Test bucket: FAIL**
 ```
