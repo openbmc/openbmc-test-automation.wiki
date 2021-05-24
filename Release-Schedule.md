@@ -1,6 +1,8 @@
 # May 21 2021
 
-Community 2.10 Tagging build testing https://jenkins.openbmc.org/job/release-tag/9/ 
+Community 2.10 (**Hardknott**) Tagging build testing https://jenkins.openbmc.org/job/release-tag/9/ 
+
+yocto release refer https://wiki.yoctoproject.org/wiki/Releases 
 
 OpenBMC test repository will also tag a branch and release once this activity is completed. 
 
