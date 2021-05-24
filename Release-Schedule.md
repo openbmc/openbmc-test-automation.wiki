@@ -17,7 +17,8 @@ System: Witherspoon
 - [ ] 3. https://github.com/openbmc/phosphor-host-ipmid/issues/171
 - [ ] 4. https://github.com/openbmc/phosphor-host-ipmid/issues/172
 - [ ] 5. https://github.com/openbmc/phosphor-host-ipmid/issues/173
-- [ ] 6. https://github.com/openbmc/phosphor-snmp/issues/3
+- [ ] 6. https://github.com/openbmc/phosphor-host-ipmid/issues/174
+- [ ] 7. https://github.com/openbmc/phosphor-snmp/issues/3
 
 # Test Report
 
@@ -160,6 +161,7 @@ Note: Bug opened for the failure. Not a blocker.
 - [ ] 1. https://github.com/openbmc/phosphor-host-ipmid/issues/171
 - [ ] 2. https://github.com/openbmc/phosphor-host-ipmid/issues/172
 - [ ] 3. https://github.com/openbmc/phosphor-host-ipmid/issues/173
+- [ ] 4. https://github.com/openbmc/phosphor-host-ipmid/issues/174
 
 **7. BMC Reset test (Loop 20 iteration at Host standby and check for errors): PASS**
 ```
