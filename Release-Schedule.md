@@ -4,14 +4,19 @@ Community 2.10 Tagging build testing https://jenkins.openbmc.org/job/release-tag
 
 OpenBMC test repository will also tag a branch and release once this activity is completed. 
 
-# Status: IN PROGRESS
+# Status: COMPLETED
+
+**Overall, the driver is stable. The certificate failures could potentially block LDAP secure functions.**
+
+**Note:** Witherspoon system have LDAP services removed in the driver, so we couldn't test it. If anyone in community check on it on their box.
+
 ```
 Build: https://jenkins.openbmc.org/job/release-tag/9/
 BMC Driver Version: 2.10.0-rc1-dirty    
 (Linux witherspoon 5.10.36-fa5949e #1 Thu May 20 16:34:31 UTC 2021 armv6l GNU/Linux)
 System: Witherspoon
 ```
-# Defect List:
+# Defect(s) List:
 - [ ] 1. https://github.com/openbmc/phosphor-certificate-manager/issues/19
 - [ ] 2. https://github.com/openbmc/phosphor-certificate-manager/issues/20
 - [ ] 3. https://github.com/openbmc/phosphor-host-ipmid/issues/171
