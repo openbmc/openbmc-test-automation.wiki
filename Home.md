@@ -1,4 +1,9 @@
 **To get started on the existing test infrastructure:**
+
+# OpenBMC Education series recording on Youtube [Testing Automation](https://www.youtube.com/watch?v=e4IjF5WQc0Y)
+
+-------------------------------------------------------------------------------------------------------------------
+
 - [x] OpenBMC Test sign-on: https://drive.google.com/file/d/1-BuVY802-WRqBlrRmIPOKowEqQ-oYPCI/view?usp=sharing
 
 - [x] Test Workgroup Wiki: https://github.com/openbmc/openbmc/wiki/Test-work-group
