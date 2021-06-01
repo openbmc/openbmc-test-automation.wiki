@@ -1,3 +1,7 @@
+*June 01 2021*
+
+Community testing 2.10 Tagging report https://github.com/openbmc/openbmc-test-automation/wiki/Release-Schedule#may-21-2021
+
 *March 19 2021*
 
 Test can be run on openbmc stack for POWER, x86 and others. Support are in place with more changes in progress.
