@@ -1,6 +1,6 @@
 **To get started on the existing test infrastructure:**
 
-# OpenBMC Education series recording on Youtube [Testing Automation](https://www.youtube.com/watch?v=e4IjF5WQc0Y)
+**OpenBMC Education series recording on Youtube** [Testing Automation](https://www.youtube.com/watch?v=e4IjF5WQc0Y)
 
 -------------------------------------------------------------------------------------------------------------------
 
