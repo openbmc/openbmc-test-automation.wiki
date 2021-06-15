@@ -1,3 +1,7 @@
+*June 15 2021*
+
+A stand-alone script for failure data collection from BMC and host partition support, work in progress. 
+
 *June 01 2021*
 
 Community testing 2.10 Tagging report https://github.com/openbmc/openbmc-test-automation/wiki/Release-Schedule#may-21-2021
