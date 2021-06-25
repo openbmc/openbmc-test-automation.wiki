@@ -1,3 +1,29 @@
+*June 25 2021*
+
+FFDC stand-alone script https://github.com/openbmc/openbmc-test-automation/tree/master/ffdc
+- Python3.x
+- YAML driven data 
+- Click based CLI
+- redfishtool, SSH , SCP protocols supports
+
+Initial outlook, more supports are in progress
+```
+$ python3 collect_ffdc.py -h
+Usage: collect_ffdc.py [OPTIONS]
+
+  Stand alone CLI to generate and collect FFDC from the selected target.
+
+Options:
+  -r, --remote TEXT       Name/IP of the remote (targeting) host. [default: OPENBMC_HOST]
+  -u, --username TEXT     User on the remote host with access to FFDC files.[default: OPENBMC_USERNAME]
+  -p, --password TEXT     Password for user on remote host. [default: OPENBMC_PASSWORD]
+  -f, --ffdc_config TEXT  YAML Configuration file listing commands and files for FFDC.  [default: ffdc/ffdc_config.yaml]
+  -l, --location TEXT     Location to store collected FFDC data  [default: /tmp]
+  -t, --remote_type TEXT  OS type of the remote (targeting) host. OPENBMC, RHEL, UBUNTU, AIX  [default: OPENBMC]
+  -h, --help              Show this message and exit.
+
+```
+
 *June 15 2021*
 
 A stand-alone script for failure data collection from BMC and host partition support, work in progress. 
