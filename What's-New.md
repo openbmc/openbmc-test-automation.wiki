@@ -4,7 +4,7 @@ FFDC stand-alone script https://github.com/openbmc/openbmc-test-automation/tree/
 - Python3.x
 - YAML driven data 
 - Click based CLI
-- redfishtool, SSH , SCP protocols supports
+- redfishtool, SSH , SCP protocols support
 
 Initial outlook, more supports are in progress
 ```
