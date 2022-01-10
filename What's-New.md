@@ -1,3 +1,10 @@
+*Jan 10 2022*
+Support for python 3.6x version ended.  
+
+The Master branch will be used for Python 3.8x or higher version support and changes around it.
+
+Use [python3.6-stable](https://github.com/openbmc/openbmc-test-automation/tree/python3.6-stable) branch. 
+
 *June 25 2021*
 
 FFDC stand-alone script https://github.com/openbmc/openbmc-test-automation/tree/master/ffdc
