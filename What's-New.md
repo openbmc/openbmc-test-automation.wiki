@@ -4,7 +4,7 @@ Support for python 3.6x version ended.
 
 The Master branch will be used for Python 3.8x or higher version support and changes around it.
 
-Use [python3.6-stable](https://github.com/openbmc/openbmc-test-automation/tree/python3.6-stable) branch. 
+Use [python3.6-stable](https://github.com/openbmc/openbmc-test-automation/tree/python3.6-stable) branch if needed 3.6x
 
 Current working level of python 
 python_version:                                   3.8.5 (default, Jan 27 2021, 15:41:15) [GCC 9.3.0]
