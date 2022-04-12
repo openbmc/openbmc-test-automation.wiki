@@ -1,6 +1,6 @@
 *Jan 10 2022*
 
-Support for Yython 3.6x version ended.  
+Support for Python 3.6x version ended.  
 
 The Master branch will be used for Python 3.8x or higher version support and changes around it.
 
