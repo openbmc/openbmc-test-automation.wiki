@@ -1,3 +1,32 @@
+*Aug 02 2022*
+************************************************************************************************
+**!!!! NOTIFICATION !!!!**
+
+Coming up with Changes for robotframework-requests https://github.com/openbmc/openbmc-test-automation/issues/2105 
+
+**Current working package version:**
+
+     robotframework-requests            0.7.2
+
+****To Test:****
+
+      pip3 install robotframework-requests -U
+
+      Version latest:
+      robotframework-requests         0.9.3
+
+**Plan action:**
+
+1. Branch a new release to mark the last stable before the changes
+2. No changes made to `openbmc-test-automation/tree/master/tests/` - Deprecated
+3. Test changes commits for Test HW Jenkins CI and test code
+```
+https://gerrit.openbmc.org/c/openbmc/openbmc-test-automation/+/56052
+https://gerrit.openbmc.org/c/openbmc/openbmc-build-scripts/+/56079
+```
+
+
+************************************************************************************************
 *Jan 10 2022*
 
 Support for Python 3.6x version ended.  
