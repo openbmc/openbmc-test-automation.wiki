@@ -1,3 +1,9 @@
+# Aug 05 2022
+
+Upcoming release due to robotframework-requests  upgrade
+
+READ: https://github.com/openbmc/openbmc-test-automation/wiki/What%27s-New
+
 # May 21 2021
 
 Community 2.10 (**Hardknott**) Tagging build testing https://jenkins.openbmc.org/job/release-tag/9/ 
