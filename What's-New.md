@@ -11,9 +11,12 @@ Merged changes for robotframework-requests https://github.com/openbmc/openbmc-te
 ****To Test:****
 
       pip3 install robotframework-requests -U
+      pip3 install robotframework-jsonlibrary -U
+      
 
       Version latest:
       robotframework-requests         0.9.3
+      robotframework-jsonlibrary      0.4.1
 
 **Plan action:**
 
