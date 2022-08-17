@@ -2,7 +2,7 @@
 ************************************************************************************************
 # **IMPORTANT NOTIFICATION **
 
-Coming up with Changes for robotframework-requests https://github.com/openbmc/openbmc-test-automation/issues/2105 
+Merged changes for robotframework-requests https://github.com/openbmc/openbmc-test-automation/issues/2105 
 
 **Current working package version:**
 
@@ -19,7 +19,7 @@ Coming up with Changes for robotframework-requests https://github.com/openbmc/op
 
 1. Branch a new release to mark the last stable before the changes: v3.0-stable
 2. No changes made to `openbmc-test-automation/tree/master/tests/` - Deprecated
-3. Test changes commits for Test HW Jenkins CI and test code
+3. Test changes commit for Test HW Jenkins CI and test code
 ```
 https://gerrit.openbmc.org/c/openbmc/openbmc-test-automation/+/56052
 https://gerrit.openbmc.org/c/openbmc/openbmc-build-scripts/+/56079
