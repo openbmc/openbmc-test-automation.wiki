@@ -17,7 +17,7 @@ Coming up with Changes for robotframework-requests https://github.com/openbmc/op
 
 **Plan action:**
 
-1. Branch a new release to mark the last stable before the changes
+1. Branch a new release to mark the last stable before the changes: v3.0-stable
 2. No changes made to `openbmc-test-automation/tree/master/tests/` - Deprecated
 3. Test changes commits for Test HW Jenkins CI and test code
 ```
