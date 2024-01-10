@@ -4,7 +4,7 @@
 ************************************************************************************************
 Release Note: v4.0-stable
 
-The last supported level for Legacy REST and tools used in the test.
+The last supported level for Legacy REST, Angular JS and tools used in the test.
 
 https://github.com/openbmc/openbmc-test-automation/releases/tag/v4.0-stable
 
