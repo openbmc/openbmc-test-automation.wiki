@@ -1,3 +1,10 @@
+# June 28 2024 (upcoming) 
+
+Robot Framework 7.0: Update code syntax overall in the repository.
+
+Refer: https://github.com/openbmc/openbmc-test-automation/wiki/Notification
+
+
 # Dec 08 2023
 
 Release Note: v4.0-stable
