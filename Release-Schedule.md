@@ -19,7 +19,7 @@ For more information, you can reach us out on OpenBMC discord https://discord.gg
 
 Upcoming release due to robotframework-requests  upgrade
 
-READ: https://github.com/openbmc/openbmc-test-automation/wiki/What%27s-New
+READ: https://github.com/openbmc/openbmc-test-automation/wiki/Notification
 
 # May 21 2021
 
