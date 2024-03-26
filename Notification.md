@@ -1,5 +1,22 @@
 # **IMPORTANT NOTIFICATION **
 
+*March 26 2024*
+************************************************************************************************
+Robot Framework 7.0: Update code syntax overall in the repository.
+
+Reference: https://github.com/robotframework/robotframework/releases/tag/v7.0
+
+ETA to move to the latest robot syntax is Q2 end 2024. 
+
+Current Commits in review (on hold): 
+
+https://gerrit.openbmc.org/c/openbmc/openbmc-test-automation/+/68906
+
+https://gerrit.openbmc.org/c/openbmc/openbmc-test-automation/+/67376
+
+************************************************************************************************
+
+
 *Dec 08 2023*
 ************************************************************************************************
 Release Note: v4.0-stable
@@ -9,13 +26,13 @@ The last supported level for Legacy REST, Angular JS and tools used in the test.
 https://github.com/openbmc/openbmc-test-automation/releases/tag/v4.0-stable
 
 As communicated earlier, the expected changes on the latest master will follow starting next year but in phases gracefully.
-- Remove tools and codes supports which are no longer relevant (refer above release note if you still need it )
+- Remove tools and code supports which are no longer relevant (refer above release note if you still need it )
 - Update/revisit documentation README and other information as part of the activity to maintain the relevant data
 - Consolidation / Grouping of test suites/files to minimize clutter test directories across the repository
 - Disable Legacy Rest and default to Redfish ONLY and remove flows which we had to support both in code
 - Continue to update codes are per new changes in the Robot and Python versions available.
 
-For more information you can reach us out on OpenBMC discord https://discord.gg/8rvZJQbE      #test-automation (https://discord.gg/4G3vd5rP )
+For more information, you can reach us out on OpenBMC discord https://discord.gg/8rvZJQbE      #test-automation (https://discord.gg/4G3vd5rP )
 
 *Aug 02 2022*
 ************************************************************************************************
