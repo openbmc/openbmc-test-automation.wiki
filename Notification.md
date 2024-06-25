@@ -1,4 +1,13 @@
 # **IMPORTANT NOTIFICATION **
+*June 25 2024*
+************************************************************************************************
+Release Note: https://github.com/openbmc/openbmc-test-automation/releases/tag/v5.0-stable
+
+Upcoming changes Robot Framework 7.0: 
+
+OpenBMC Test Robot Framework 7.0: changes in the repository and new branch checkpoint for older version
+
+Mailing list: https://lists.ozlabs.org/pipermail/openbmc/2024-June/035433.html
 
 *March 26 2024*
 ************************************************************************************************
